@@ -1,0 +1,75 @@
+name: Construire l'APK Android
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+jobs:
+  build-apk:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Recuperer le code
+        uses: actions/checkout@v4
+
+      - name: Verifier le projet et l'adresse du serveur
+        env:
+          SERVER_URL: ${{ vars.SERVER_URL }}
+        run: |
+          for f in package.json vite.config.ts capacitor.config.json; do
+            [ -f "$f" ] || { echo "::error::Fichier absent a la racine du depot : $f"; exit 1; }
+          done
+          case "$SERVER_URL" in
+            https://*) echo "Serveur : $SERVER_URL" ;;
+            *) echo "::error::Variable SERVER_URL absente ou invalide. Ajoutez-la dans Settings > Secrets and variables > Actions > Variables (ex. https://nionso.mondomaine.com)."; exit 1 ;;
+          esac
+
+      - name: Installer Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Installer Bun
+        uses: oven-sh/setup-bun@v2
+
+      - name: Installer Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+
+      - name: Installer les dependances
+        run: |
+          bun install
+          bun add -d @capacitor/core@7 @capacitor/cli@7 @capacitor/android@7
+
+      - name: Construire l'interface web
+        run: bun run build
+
+      - name: Preparer le projet Android
+        env:
+          SERVER_URL: ${{ vars.SERVER_URL }}
+        run: |
+          node -e "
+          const fs=require('fs');
+          const c=JSON.parse(fs.readFileSync('capacitor.config.json','utf8'));
+          c.server={url:process.env.SERVER_URL,cleartext:false};
+          fs.writeFileSync('capacitor.config.json',JSON.stringify(c,null,2));
+          "
+          npx cap add android
+          npx cap sync android
+
+      - name: Compiler l'APK
+        working-directory: android
+        run: |
+          chmod +x gradlew
+          ./gradlew assembleDebug --no-daemon
+
+      - name: Renommer l'APK
+        run: cp android/app/build/outputs/apk/debug/app-debug.apk NIONSO-IA-Studio.apk
+
+      - name: Mettre l'APK a disposition
+        uses: actions/upload-artifact@v4
+        with:
+          name: NIONSO-IA-Studio-apk
+          path: NIONSO-IA-Studio.apk
