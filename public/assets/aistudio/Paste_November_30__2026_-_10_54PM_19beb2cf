@@ -1,0 +1,272 @@
+══════════════════════════════════════════════
+NIONSO IA STUDIO : CAHIER DES CHARGES FONDATEUR COMPLET
+Un produit de Himara Group
+══════════════════════════════════════════════
+
+# 0. INSTRUCTIONS POUR L'OUTIL QUI CONSTRUIT
+- Construis par PHASES (section 21). Livre et teste la Phase 1 avant de passer à la suivante. Ne génère pas tout d'un coup.
+- Ne casse jamais l'existant.
+- AUCUN secret dans le front : clés des fournisseurs IA, clés de paiement, clé e-mail, comptes de réception et configuration sensible restent côté serveur (variables d'environnement ou configuration serveur).
+- Interface en français par défaut (puis anglais, lingala, swahili), mobile d'abord, PWA.
+- Honnêteté : ne prétends jamais qu'une fonction marche si elle n'est pas testée. Signale en fin de livraison ce qui est simulé, partiel ou à valider.
+- Ne contourne jamais l'interdiction d'un fournisseur : développe une alternative ou signale la limite.
+
+# 1. PRÉSENTATION
+NIONSO signifie « Tout » en lingala. NIONSO IA Studio, produit de Himara Group, est une plateforme d'intelligence artificielle universelle : discuter, écrire, programmer, créer images, vidéos, sons et musiques, analyser des données, rechercher, construire des applications, automatiser et collaborer. Ce n'est pas un simple chatbot : c'est un environnement de travail où une idée devient une réalisation concrète.
+Slogan : « Tout créer. Tout produire. Tout réunir. »
+Principe légal : plateforme ORIGINALE, qui intègre des modèles et services accessibles légalement via leurs API officielles. Elle ne copie aucune interface, marque ou technologie protégée et ne se présente jamais sous le nom d'un autre produit.
+
+## 1.1 Ce qui rend NIONSO différent
+1. Un seul espace, tous les studios, qui communiquent dans un projet unique.
+2. Intégrable dans n'importe quel site (widget, iframe, SDK, API).
+3. Pensé pour l'Afrique : lingala, swahili, mobile money, mode faible débit, tarifs accessibles.
+4. Indépendance : routage intelligent entre plusieurs fournisseurs de modèles.
+5. Transparence : chaque réponse indique le modèle utilisé et distingue faits vérifiés, hypothèses et incertitudes.
+6. Agents supervisés : l'utilisateur valide les actions sensibles.
+
+# 2. IDENTITÉ VISUELLE
+- Logo : tête d'okapi stylisée (géométrique, oreilles larges, museau allongé, rayures discrètes), dessinée de façon ORIGINALE, sur fond JAUNE. Livre-le en SVG avec variantes : carré arrondi (icône d'application), monochrome, favicon, icône maskable Android.
+- Palette : jaune okapi #F2B705 ; ivoire / blanc doré #FFF8E7 ; or #C9A227 ; or foncé #B8860B ; brun forêt #3B2A1A ; vert forêt #14532D ; noir #1A1A1A.
+- Typographie : sans-serif moderne (Inter ou Poppins) avec police de repli.
+- Thème clair (blanc doré) par défaut, thème sombre en option.
+- Ton : élégant, chaleureux, professionnel.
+- Himara Group (logo girafe) apparaît discrètement dans « À propos », les e-mails et pieds de page : « Un produit de Himara Group ».
+
+# 3. LES DEUX ÉCRANS D'ACCUEIL (À RESPECTER EXACTEMENT)
+
+## 3.1 Écran n°1 (splash)
+- Fond BLANC uni.
+- Logo (tête d'okapi sur fond jaune) parfaitement CENTRÉ, horizontalement et verticalement.
+- Juste en dessous : « NIONSO IA Studio », centré, en gras, brun forêt ou or foncé.
+- Rien d'autre. Respecte les zones sûres (encoche, barre de navigation).
+- Durée environ 2 secondes (le temps de charger), fondu à l'apparition puis fondu vers l'écran n°2. Ne rallonge jamais artificiellement ; si le chargement est plus long, ajoute un petit indicateur discret.
+
+## 3.2 Écran n°2 (accueil de l'assistant)
+Reproduis EXACTEMENT la disposition de la capture de référence (téléphone 720 × 1576 px). Utilise la référence uniquement pour la disposition : aucun nom, icône, étoile ni couleur de la marque d'origine.
+- Barre d'état du système respectée.
+- En-tête (centré à environ 7,5 % de la hauteur) : à gauche, icône menu (trois barres) ; au centre, UNIQUEMENT le logo NIONSO (tête d'okapi sur fond jaune, environ 44 px), sans texte, avec dessous une petite pastille « Auto ▾ » (sélecteur de mode/modèle) ; à droite, avatar rond de l'utilisateur (environ 56 px).
+- Salutation « Bonjour [Prénom] » centrée, grande (28 à 30 sp), à environ 47 % de la hauteur, en or foncé (#B8860B), léger dégradé doré autorisé.
+- Barre de saisie en bas (de 85 % à 97 % de la hauteur), marges latérales d'environ 3 %, coins très arrondis, fond blanc légèrement translucide, bordure fine dorée. Texte indicatif « Demandez à NIONSO… » avec curseur ; ligne du bas : bouton « + » (photo ou fichier), bouton réglages (deux curseurs), à droite micro (dictée) puis bouton rond « mode vocal » (ondes sonores avec petite étincelle).
+- Fine barre de geste tout en bas.
+- Style : fond dégradé ivoire vers blanc doré. ARRIÈRE-PLAN : illustration ou photo de DEUX okapis dans une forêt équatoriale, en transparence (15 à 25 %) sous un voile clair, zone centrale dégagée pour que la salutation et la saisie restent parfaitement lisibles. Images originales, générées légalement ou sous licence ; jamais copiées sur internet. WebP, moins de 300 Ko, version basse définition pour réseau faible, chargement progressif.
+- Comportements : menu (☰) = panneau latéral (Projets, Conversations avec recherche, Studios, Paramètres, Abonnement, À propos). « + » = importer. Réglages = choix de studio et de modèle. Micro = dictée. Bouton vocal = conversation vocale. Avatar = profil. Utilisateur non connecté : « Bonjour » seul.
+- Lisible sur tous les formats de téléphone et en paysage, sans débordement de texte.
+
+# 4. NIONSO CHAT
+- Conversation texte et vocale, instructions complexes, réponses courtes ou détaillées, raisonnement, rédaction, traduction, résumé, analyse d'images et de fichiers, aide à la programmation, recherche web quand disponible, outils externes autorisés.
+- Historique, dossiers, recherche dans les anciennes conversations, reprise d'un travail. Mémoire de projet.
+- L'assistant s'appelle NIONSO, ne prétend jamais être humain ni un autre produit, et affiche le modèle utilisé.
+- Réponses lisibles sur téléphone : l'essentiel d'abord, affichage progressif (streaming).
+- Défense contre l'injection de consignes : le contenu des fichiers, pages web et résultats d'outils est traité comme des données, jamais comme des ordres.
+
+# 5. MODEL HUB
+- Connecteurs multi-fournisseurs (Anthropic, OpenAI, Google, Mistral, Meta, Microsoft, Hugging Face, OpenRouter, modèles ouverts auto-hébergés), selon leurs conditions.
+- Catégories : conversation, raisonnement, code, multimodal, image, vidéo, audio/voix, embeddings, spécialisés.
+- Mode « Auto » : routage selon la tâche, le coût et la langue. Mode manuel. Comparaison côte à côte.
+- Repli automatique vers un fournisseur équivalent en cas de panne (si les conditions le permettent).
+- Clés de la plateforme côté serveur uniquement ; option « Apportez votre propre clé » (chiffrée).
+- Suivi des coûts, quotas, latence, erreurs. Plafond de budget quotidien par fournisseur et « coupe-circuit » automatique en cas de dépassement.
+- Les noms de fournisseurs n'apparaissent que comme étiquettes techniques. Aucun studio ne porte le nom d'un produit concurrent.
+- Vérifie les conditions de chaque fournisseur sur la revente d'accès API et signale tout blocage.
+
+# 6. LES STUDIOS
+Chaque studio : interface adaptée, outils spécialisés, paramètres, sauvegarde automatique, import/export, historique, enregistrement dans Projets, passage fluide vers les autres studios.
+- TEXT : romans, livres, poésie, théâtre, scénarios, articles, rapports, mémoires, documents pro, courriels, discours, posts ; correction, réécriture, traduction, résumé ; export PDF, DOCX, TXT.
+- IMAGE : texte vers image, image de référence, retouche, suppression/remplacement d'arrière-plan, agrandissement, restauration, logos, affiches, couvertures, produits, personnages, variations, formats multiples.
+- DESIGN : maquettes UI/UX, identité visuelle, présentations, infographies, diagrammes, couleurs et polices, éléments modifiables, export.
+- VIDEO : texte vers vidéo, image vers vidéo, scénarios, storyboards, montage assisté, sous-titres, formats réseaux sociaux, export. Tâches longues en file d'attente avec notification de fin.
+- VOICE : synthèse vocale, narration, doublage, transcription, traduction audio, conversation vocale, nettoyage du bruit. Voix réelles seulement avec consentement prouvé.
+- MUSIC : mélodies, chansons originales, paroles, arrangements, jingles, ambiances, mixage et mastering assistés.
+- 3D : modèles, objets, textures, prévisualisation, export.
+- CODE : génération, explication, correction, refactorisation, tests, documentation, Git, terminal en bac à sable, projets complets ; langages courants (JS, TS, Python, Java, Kotlin, Swift, PHP, C/C++/C#, Go, Rust, SQL, HTML/CSS).
+- APP BUILDER : décrire une application en langage naturel puis la construire (sites, PWA, Android, tableaux de bord, bases de données, authentification, API) ; aperçu, tests, export, préparation au déploiement.
+- AGENTS : agents spécialisés avec nom, mission, instructions, outils autorisés, modèle, mémoire, limites, permissions, historique, supervision ; collaboration contrôlée entre agents.
+- RESEARCH : recherche documentaire et web, analyse de sources, synthèses, citations vérifiées, bibliographie ; sépare vérifié / hypothèse / incertain.
+- DATA : import CSV, XLSX, JSON ; nettoyage, statistiques, graphiques, anomalies, rapports, aide Python et SQL.
+- AUTOMATION : workflows, déclencheurs, actions, conditions, planification, intégrations API, historique ; confirmation avant toute action sensible.
+- CONSOLE : espace développeur (fournisseurs, clés, requêtes de test, journaux, latence, consommation, webhooks, documentation API).
+- PROJECTS : projets, dossiers, versions, tâches, collaborateurs, recherche, export ; tous les studios y enregistrent leurs productions.
+- MEMORY : mémoire de projet et préférences, visible, modifiable, supprimable ; séparation personnel / professionnel ; jamais de stockage incontrôlé de données sensibles.
+- VAULT : coffre de fichiers chiffré, classement, prévisualisation, partage par lien expirant, suppression définitive.
+- TEAM : espaces d'équipe, rôles (propriétaire, administrateur, membre, lecteur), commentaires, partage, journal d'activité.
+- TEMPLATES : modèles prêts à l'emploi (CV, plan d'affaires, site vitrine, scénario…).
+
+# 7. OFFRES ET TARIFS
+Prix en dollars américains, facturation MENSUELLE (option annuelle plus tard). Équivalent indicatif en CDF.
+
+## 7.1 Offre Free (essai)
+- 7 messages texte au total, sans paiement, avec compte vérifié. Texte uniquement (pas d'image, vidéo, voix, musique, 3D).
+- Compteur visible : « Il vous reste X messages d'essai ».
+- Comptage CÔTÉ SERVEUR, lié au compte, avec protections anti-abus : e-mail vérifié, limitation par appareil et par IP, captcha.
+- Au 7e message : écran d'abonnement clair, sans pression. Les conversations restent consultables.
+
+## 7.2 Huit offres payantes
+Tous les studios sont accessibles dès la première offre ; ce qui change : crédits, qualité des modèles, durée vidéo, sites intégrés, places d'équipe, stockage, support.
+Prix FIXÉS : 9 $ (première) et 318 $ soldé à 258 $ (dernière). Les autres prix et quantités sont des PROPOSITIONS à recalibrer avec les coûts réels.
+1. Sève : 9 $ | 1 000 crédits | modèles standard | 1 site | 1 place | 2 Go
+2. Liane : 19 $ | 3 000 crédits | standard | 2 sites | 1 place | 5 Go
+3. Canopée : 39 $ | 8 000 crédits | standard + avancés | 3 sites | 1 place | 15 Go
+4. Rivière : 69 $ | 18 000 crédits | avancés | 5 sites | 2 places | 40 Go
+5. Ituri : 109 $ | 35 000 crédits | avancés + premium | 10 sites | 3 places | 100 Go
+6. Virunga : 169 $ | 70 000 crédits | premium | 20 sites | 5 places | 250 Go
+7. Équateur : 229 $ | 140 000 crédits | premium + priorité | 50 sites | 10 places | 500 Go
+8. Okapi Royal : 318 $, SOLDÉ À 258 $ | 300 000 crédits | tous les modèles, file prioritaire | 100 sites | 25 places | 1 To | marque blanche | support prioritaire | accès anticipé
+Affichage de l'offre 8 : 318 $ barré, 258 $ en évidence, « Vous économisez 60 $ ». Compte à rebours ou date de fin uniquement si la promotion a réellement une fin. Pas de fausse urgence.
+
+## 7.3 Crédits
+- Chaque action consomme des crédits selon son coût réel (départ : 1 message = 1 crédit ; 1 image = 10 ; 1 seconde de vidéo = 50 ; 1 minute de musique = 100). Barème modifiable par l'administrateur.
+- Solde en temps réel, alerte à 80 %, aucun dépassement sans accord, packs de crédits supplémentaires, historique.
+- Grand livre de crédits atomique côté serveur (pas de double dépense).
+- Les crédits mensuels non utilisés expirent à la fin de la période (règle à afficher clairement) ; les packs achetés séparément durent 12 mois.
+
+# 8. PAIEMENTS
+
+## 8.1 Principe
+- Phase 1 : paiement MANUEL VÉRIFIÉ par mobile money et virement bancaire. Crée dès le départ une interface « PaymentProvider » avec un fournisseur « Manuel » ; on pourra brancher plus tard un agrégateur automatique (PawaPay, Flutterwave, CinetPay) et Stripe pour les cartes sans réécrire le reste.
+- Une commande ne donne droit à l'offre ou aux crédits qu'APRÈS validation du paiement par le serveur. Jamais d'activation sur simple déclaration du client.
+
+## 8.2 Comptes de réception (configuration serveur)
+- M-Pesa : +243810354555
+- IllicoCash : +243810354555 (même numéro que M-Pesa)
+- Airtel Money : +243980101075
+- Rawbank (virement) : 00034-01125657001-30
+Variables serveur à créer : PAY_MPESA_NUMBER, PAY_ILLICOCASH_NUMBER, PAY_AIRTEL_NUMBER, PAY_RAWBANK_ACCOUNT, plus PAY_*_HOLDER_NAME (nom du titulaire à confirmer par le propriétaire) et PAY_RAWBANK_CURRENCY (USD ou CDF, à confirmer).
+Règles de stockage et d'affichage :
+- Les numéros et le compte ne figurent JAMAIS dans le code front, le dépôt, le bundle, le widget, les pages publiques, la landing page, les e-mails de masse ni les journaux.
+- Ils sont servis uniquement par une route authentifiée GET /api/payment-methods, au moment du paiement, pour une commande ouverte.
+- Modification des comptes de réception depuis l'administration = action ULTRA sensible : réauthentification, 2FA, journal d'audit, e-mail d'alerte au propriétaire avant et après le changement.
+- Si les titulaires ne sont pas renseignés, affiche « Nom du titulaire : à confirmer » et signale-le dans la livraison.
+
+## 8.3 Parcours client
+1. L'utilisateur choisit une offre ou un pack, voit le récapitulatif (prix, crédits, période) puis « Payer ».
+2. Il choisit le mode : M-Pesa, Airtel Money, IllicoCash ou virement Rawbank.
+3. Le serveur crée une COMMANDE avec un code de référence unique (ex. NIO-7F3K9) et affiche : le montant exact, le numéro ou compte de réception, le nom du titulaire, le code de référence à indiquer dans le motif ou le message quand l'opérateur le permet, et les étapes simples (« ouvrez votre application ou menu de paiement mobile, envoyez le montant exact, gardez le SMS de confirmation »). N'invente aucun code USSD : renvoie vers l'application ou le menu officiel de l'opérateur.
+4. Après paiement, l'utilisateur déclare : identifiant de transaction (ID du SMS de confirmation), numéro ou compte de l'expéditeur, montant payé, date et heure, capture d'écran facultative (image seulement, taille limitée).
+5. Statut visible : « En attente de vérification ». Aucun délai promis dans le code ; affiche le délai configuré par l'administrateur.
+6. À la validation : offre ou crédits activés, reçu PDF envoyé par e-mail, notification dans l'application. En cas de rejet : motif clair et possibilité de corriger ou de contacter le support.
+États : created → awaiting_payment → proof_submitted → under_review → approved | rejected | expired | refunded. Commande expirée après un délai configurable (défaut 2 h sans preuve).
+
+## 8.4 Vérification par l'administrateur
+- Écran « Paiements à vérifier » avec file de commandes, preuve, montant attendu et déclaré, anomalies signalées.
+- L'administrateur compare avec le relevé réel de l'opérateur ou de la banque avant d'approuver. Approbation et rejet en un geste, avec motif.
+- Notification (e-mail et notification push) à l'administrateur pour chaque nouvelle preuve.
+- Rôles : seul « finance » ou « propriétaire » peut approuver. 2FA obligatoire. Journal d'audit non modifiable (qui, quand, quoi).
+- Plus tard : import du relevé opérateur (CSV) pour rapprochement automatique.
+
+## 8.5 Anti-fraude
+- Un identifiant de transaction ne peut servir qu'une seule fois (unicité stricte, insensible à la casse).
+- Montant reçu ≥ prix de la commande ; moins = « paiement partiel » traité à la main ; plus = surplus converti en crédits ou remboursé.
+- Détection des captures d'écran en double (empreinte de l'image) et des soumissions répétées ; limitation : 5 déclarations par heure et par utilisateur.
+- Les captures ne prouvent rien à elles seules : seule la concordance avec le relevé réel valide.
+- Comptes suspects (plusieurs rejets) : gel temporaire et examen manuel.
+- Message permanent affiché : « NIONSO ne vous demandera JAMAIS votre code PIN ni vos mots de passe. »
+
+## 8.6 Montants et devises
+- Prix de référence en dollars. Équivalent en CDF affiché à titre indicatif avec un taux fixé par l'administrateur, figé pendant la durée de la commande.
+- Le payeur choisit USD ou CDF selon son portefeuille ; le montant exact à payer est affiché dans la devise choisie.
+- Frais de l'opérateur ou de la banque à la charge du payeur (le montant REÇU doit couvrir le prix). Option configurable.
+
+## 8.7 Renouvellement et expiration
+- Pas de prélèvement automatique : rappel 3 jours avant l'échéance, un jour avant, puis le jour même, avec un bouton « Renouveler ».
+- Période de grâce configurable (défaut 3 jours) puis retour à l'offre Free ; les données sont conservées.
+- Changement d'offre : calcul clair du prorata affiché avant paiement.
+
+## 8.8 Remboursements et litiges
+- Politique écrite, affichée avant l'achat : remboursement sur demande dans un délai défini, au prorata des crédits non utilisés, selon la loi applicable.
+- Le remboursement manuel passe par le même circuit de validation (journal d'audit). Les crédits correspondants sont retirés.
+- Bouton « Signaler un problème de paiement » par commande.
+
+## 8.9 Reçus et comptabilité
+- Reçu PDF numéroté séquentiellement (NIO-AAAA-000001) : date, client, offre, montant, devise, mode de paiement, référence ; mentions légales de Himara Group.
+- Export CSV mensuel et journalier pour la comptabilité et les déclarations fiscales.
+- Tableau de bord : revenus, commandes par statut, délai moyen de validation, taux de rejet.
+
+## 8.10 Évolution
+- Phase ultérieure : paiement automatique via un agrégateur (webhooks signés, vérification de signature, idempotence) pour supprimer la validation manuelle, tout en gardant le mode manuel en secours.
+- Les opérateurs peuvent limiter ou interdire la réception d'achats commerciaux sur un compte de particulier : le propriétaire doit vérifier auprès de chaque opérateur et envisager des comptes marchands (signale-le dans la livraison).
+
+# 9. INTÉGRATION DANS LES SITES
+- Widget en une ligne : <script src="https://[domaine-nionso]/widget.js" data-site-key="CLÉ_PUBLIQUE" async></script> (domaine à remplacer).
+- Modes : bulle flottante, page de chat, studio embarqué, iframe, SDK JavaScript, API REST.
+- Personnalisation : couleurs, logo, accueil, langue, position, agent préconfiguré.
+- Base de connaissances du site : réponses fondées sur les pages ou documents fournis (RAG), avec sources citées.
+- Sécurité : clé PUBLIQUE liée à une liste de domaines autorisés, clé secrète jamais exposée, CORS et CSP, limitation de débit par site et par visiteur, captcha, quotas liés à l'offre.
+- Légèreté : script initial sous 30 Ko, chargement asynchrone, isolation du style (Shadow DOM).
+- Statistiques par site : conversations, crédits utilisés, questions fréquentes. Consentement et mention de confidentialité pour les visiteurs. Marque blanche selon l'offre.
+- Les moyens de paiement de NIONSO n'apparaissent jamais dans le widget.
+
+# 10. SITE VITRINE (LANDING PAGE)
+- Page publique légère, belle, en français et anglais : présentation, studios, démonstration, tarifs (sans numéros de paiement), FAQ, contact, mentions légales.
+- SEO : titres, descriptions, données structurées, plan du site, vitesse élevée sur mobile.
+- Appels à l'action : « Essayer gratuitement (7 messages) » et « Voir les offres ».
+
+# 11. LANGUES ET AFRIQUE
+- Interface : français, anglais, puis lingala et swahili ; tshiluba et kikongo ensuite.
+- Réponses dans ces langues avec mention honnête « bêta » tant qu'elles ne sont pas validées par des locuteurs natifs.
+- Mode « Économie de données » : texte d'abord, médias à la demande, images compressées, arrière-plan basse définition.
+- Hors ligne partiel : historique et brouillons consultables, envoi différé.
+
+# 12. SÉCURITÉ, VIE PRIVÉE ET RÈGLES D'USAGE
+- Authentification par e-mail vérifié, 2FA en option (obligatoire pour les administrateurs). Chaque utilisateur n'accède qu'à ses données. Chiffrement en transit et au repos.
+- Secrets côté serveur, journalisation, détection d'abus, limitation de débit, protection contre l'injection de consignes et l'exfiltration de données.
+- Données personnelles : minimum nécessaire, suppression et export sur demande, pas de revente. Aucune donnée de carte stockée.
+- Contenus interdits : armes, logiciels malveillants, harcèlement, escroqueries, contenu sexuel impliquant des mineurs, usurpation d'identité, hypertrucages sans consentement.
+- Étiquetage « généré par IA » (filigrane quand c'est possible) pour images, vidéos et audios.
+- Droits d'auteur : pas de reproduction d'œuvres protégées ; signalement et retrait.
+- Mineurs : protections adaptées. Santé, droit, finance : informations générales avec renvoi vers un professionnel.
+- Signalement d'un contenu depuis chaque réponse.
+
+# 13. ARCHITECTURE TECHNIQUE (RECOMMANDÉE)
+- Front : PWA mobile d'abord (React/Next), design system NIONSO.
+- Back : Node ou Cloud Functions ; Firebase (Auth, Firestore, Storage) ou Postgres ; stockage d'objets ; base vectorielle pour mémoire et RAG.
+- Passerelle IA unique : routage, repli, mesure des coûts, crédits, filtres de sécurité.
+- Files de tâches pour générations longues avec reprise et notifications.
+- Service de paiement indépendant (PaymentProvider), grand livre de crédits, journal d'audit.
+- Observabilité : journaux, métriques, alertes. Sauvegardes régulières et plan de reprise. Drapeaux de fonctionnalités pour activer les studios progressivement.
+
+# 14. TABLEAU DE BORD ADMINISTRATEUR
+Utilisateurs, abonnements, revenus, paiements à vérifier, crédits consommés, coûts par fournisseur, marge par offre, abus, signalements, état des fournisseurs, statistiques des sites intégrés, promotions (dont l'offre à 258 $), modification sécurisée des comptes de réception, taux de change, barème des crédits.
+
+# 15. NOTIFICATIONS ET E-MAILS
+Bienvenue, commande créée, preuve reçue, paiement validé ou rejeté, reçu, rappel de renouvellement, alerte de crédits à 80 %, fin de génération. Lien de désinscription pour tout e-mail non essentiel.
+
+# 16. SUPPORT ET COMMUNAUTÉ
+Centre d'aide, FAQ, contact, suivi des demandes, support prioritaire pour les offres supérieures. Page d'état des services. Journal des nouveautés.
+
+# 17. JURIDIQUE ET CONFORMITÉ (À FAIRE VALIDER PAR UN PROFESSIONNEL)
+- Conditions d'utilisation, Politique de confidentialité, Politique de remboursement, Mentions légales de Himara Group : rédige des modèles que le propriétaire fera relire par un juriste.
+- Signale ce qui doit être vérifié : immatriculation de l'activité, obligations fiscales sur les revenus, règles sur les paiements électroniques et le mobile money en RDC, protection des données, conditions de revente des API des fournisseurs.
+- Consentement pour les cookies et les statistiques quand c'est requis.
+
+# 18. PARRAINAGE (PHASE 4)
+Code de parrainage : crédits offerts au parrain et au filleul après le premier paiement validé ; limites anti-abus (pas d'auto-parrainage, plafond mensuel).
+
+# 19. PERFORMANCE ET QUALITÉ
+- Écran n°1 visible en moins de 2 secondes sur un téléphone moyen ; chat en streaming.
+- Accessibilité : contrastes, tailles de texte réglables, lecteurs d'écran.
+- Toutes les requêtes passent par safeFetch (délai maximal, 3 tentatives avec attente exponentielle, détection hors ligne, JSON sous try/catch).
+- Messages d'erreur clairs en français : « Connexion instable, réessayez », « Crédits insuffisants », « Fournisseur indisponible, bascule en cours », « Paiement en attente de vérification ».
+
+# 20. TESTS À EXÉCUTER
+1. Écran n°1 : logo centré sur plusieurs tailles d'écran ; écran n°2 conforme à la capture.
+2. Free : 7 messages exactement puis écran d'abonnement ; contournement par cache ou nouvel appareil impossible.
+3. Paiement : parcours complet pour M-Pesa, Airtel Money, IllicoCash et virement Rawbank ; preuve valide, ID de transaction déjà utilisé, montant insuffisant, commande expirée, rejet, remboursement.
+4. Les numéros et le compte n'apparaissent dans AUCUN fichier front, ni dans le widget, ni dans la landing page, ni dans les journaux ; ils ne sortent que de /api/payment-methods pour un utilisateur connecté avec commande ouverte.
+5. Modification d'un compte de réception : exige 2FA, alerte e-mail, entrée dans le journal d'audit.
+6. Crédits : consommation exacte, alerte à 80 %, aucun dépassement, pas de double dépense, expiration.
+7. Offre 8 : 318 $ barré, 258 $, économie de 60 $.
+8. Model Hub : routage Auto, choix manuel, repli en cas de panne simulée, coupe-circuit de budget.
+9. Widget : domaine non autorisé refusé, quota atteint, aucune clé secrète visible dans la page.
+10. Réseaux faibles (3G simulée) et mode hors ligne.
+11. Règles d'accès : un utilisateur ne lit ni les projets, ni les fichiers, ni les commandes d'un autre.
+12. Contenus interdits refusés ; étiquetage « généré par IA » présent.
+
+# 21. PHASES
+Phase 1 : identité, logo, deux écrans d'accueil, compte, Chat texte, offre Free (7 messages), offres et crédits, PAIEMENT MANUEL VÉRIFIÉ (section 8) avec écran administrateur, Model Hub minimal (2 fournisseurs), Projets, Vault de base, sécurité de base, landing page.
+Phase 2 : Text, Research, Data, Image, Design, Voice, widget d'intégration.
+Phase 3 : Code, App Builder, Agents, Automation, Console, paiement automatique par agrégateur.
+Phase 4 : Video, Music, 3D, Team, Templates, marque blanche, parrainage.
+Phase 5 : langues africaines complètes, optimisation des coûts, communauté.
+
+# 22. LIVRAISON
+Résume en 10 lignes ce qui a été fait. Liste les variables d'environnement : clés des fournisseurs IA, PAY_MPESA_NUMBER, PAY_ILLICOCASH_NUMBER, PAY_AIRTEL_NUMBER, PAY_RAWBANK_ACCOUNT, PAY_*_HOLDER_NAME, PAY_RAWBANK_CURRENCY, clé du service e-mail, clés Firebase côté serveur. Donne une estimation des coûts par fournisseur et par offre. Signale honnêtement ce qui est simulé, partiel ou à tester sur de vrais téléphones, ainsi que ce qui exige une validation juridique, fiscale ou contractuelle.

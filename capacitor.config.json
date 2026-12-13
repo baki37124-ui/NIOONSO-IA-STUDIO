@@ -1,0 +1,8 @@
+{
+  "appId": "com.himara.nionso",
+  "appName": "NIONSO IA Studio",
+  "webDir": "dist",
+  "android": {
+    "allowMixedContent": false
+  }
+}

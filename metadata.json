@@ -1,0 +1,6 @@
+{
+  "name": "NIONSO IA Studio",
+  "description": "Plateforme d'intelligence artificielle universelle de Himara Group : tout créer, tout produire, tout réunir.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
